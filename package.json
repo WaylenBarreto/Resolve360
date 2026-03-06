@@ -1,0 +1,15 @@
+{
+  "name": "resolve360",
+  "version": "1.0.0",
+  "description": "Resolve360 - complaint resolution platform",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "install": "npm install --workspaces",
+    "dev": "npm run dev --workspaces",
+    "start": "npm start --workspaces"
+  }
+}
